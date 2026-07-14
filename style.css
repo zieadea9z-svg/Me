@@ -1,0 +1,16 @@
+h1{
+		font-size:100px;
+text-align: center
+	}
+	hr{
+		height: 5px;
+	background-color: black;
+		border: none;
+	}
+	html{
+	background: red;
+	}
+	.g{
+		font-size: 20px;
+		text-align: left;
+	}
